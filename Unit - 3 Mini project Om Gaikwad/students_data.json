@@ -1,0 +1,30 @@
+{
+    "2126UMLM1173": {
+        "identity": [
+            "2126UMLM1173",
+            "1173",
+            "10 09 2008"
+        ],
+        "name": "Virendra",
+        "department": "AIML",
+        "contact": {
+            "address": "ABC",
+            "email": "ABC@nomail.com"
+        },
+        "subjects": [
+            "Python",
+            "IDS",
+            "Maths"
+        ],
+        "marks": [
+            95,
+            89,
+            88
+        ],
+        "attendance": [
+            100,
+            98,
+            99
+        ]
+    }
+}
